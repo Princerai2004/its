@@ -1,0 +1,36 @@
+{
+  "name": "its-interview-tracking-system",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ITS - Interview Tracking System: Real-Time Adaptive AI Interview-as-a-Service Platform",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node backend/tests/scoring.test.js",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "build:prod": "npm --prefix backend install && npm --prefix frontend install && npm --prefix frontend run build"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.0",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^11.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "adaptive-interview",
+    "ai-interviewer",
+    "iaas",
+    "ats-integration",
+    "gemini",
+    "evaluation-dimensions"
+  ],
+  "author": "Prince Kumar Rai, Vinay Chandra Nayak, Sanjana Kumari",
+  "license": "ISC"
+}

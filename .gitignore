@@ -1,0 +1,7 @@
+node_modules/
+frontend/dist/
+backend/.env
+backend/data/db.json
+*.log
+.DS_Store
+Thumbs.db
